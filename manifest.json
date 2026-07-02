@@ -1,0 +1,23 @@
+{
+  "name": "محرر الملصقات الذكي - Limoud",
+  "short_name": "Label Editor",
+  "description": "طباعة وتصميم ملصقات الباركود الذكية بسهولة واحترافية",
+  "start_url": ".",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#FBFBFD",
+  "theme_color": "#0071E3",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
